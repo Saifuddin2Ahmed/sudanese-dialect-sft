@@ -1,0 +1,63 @@
+{
+  "source": "SDN (Mansour & Mukhtar, Zenodo 10.5281/zenodo.6869079 v1.1, CC BY 4.0)",
+  "seed": 13,
+  "missing_txt": 0,
+  "zip_md5_checked": true,
+  "train": {
+    "utterances": 3064,
+    "rows": 5341,
+    "by_task": {
+      "reply": 2422,
+      "speak": 1348,
+      "continue": 1571
+    },
+    "speakers": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "15",
+      "17",
+      "19",
+      "20",
+      "26",
+      "31",
+      "32",
+      "35"
+    ]
+  },
+  "dev": {
+    "utterances": 302,
+    "rows": 450,
+    "by_task": {
+      "speak": 131,
+      "continue": 159,
+      "reply": 160
+    },
+    "speakers": [
+      "7",
+      "8",
+      "14",
+      "16",
+      "18",
+      "21",
+      "22",
+      "24",
+      "25",
+      "27",
+      "28",
+      "29",
+      "30",
+      "33",
+      "34"
+    ]
+  },
+  "shared_targets_train_dev": 0
+}
